@@ -1,6 +1,0 @@
-flask
-requests
-gunicorn
-pymongo 
-mysql-connector-python
-python-dotenv
